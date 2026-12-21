@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D6D90F12-1CD3-446C-A9D7-63B2194C6753}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>UFCD5089_Turma04_Console</RootNamespace>
+    <AssemblyName>UFCD5089_Turma04_Console</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.6.2\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Protobuf, Version=3.35.0.0, Culture=neutral, PublicKeyToken=a7d26565bac4d604, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Protobuf.3.35.0\lib\net45\Google.Protobuf.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4, Version=1.3.8.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>..\packages\K4os.Compression.LZ4.1.3.8\lib\net462\K4os.Compression.LZ4.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4.Streams, Version=1.3.8.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>..\packages\K4os.Compression.LZ4.Streams.1.3.8\lib\net462\K4os.Compression.LZ4.Streams.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Hash.xxHash, Version=1.0.8.0, Culture=neutral, PublicKeyToken=32cd54395057cec3, processorArchitecture=MSIL">
+      <HintPath>..\packages\K4os.Hash.xxHash.1.0.8\lib\net462\K4os.Hash.xxHash.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=10.0.0.15, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.10.0.15\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.Memory, Version=10.0.0.15, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.Memory.10.0.15\lib\net462\Microsoft.Bcl.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions, Version=10.0.0.15, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.DependencyInjection.Abstractions.10.0.15\lib\net462\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions, Version=10.0.0.15, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Logging.Abstractions.10.0.15\lib\net462\Microsoft.Extensions.Logging.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data, Version=26.10.0.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>..\packages\MySql.Data.26.10.0\lib\net462\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="MySqlConnector, Version=3.0.0.0, Culture=neutral, PublicKeyToken=d33d3e53aa5f8c92, processorArchitecture=MSIL">
+      <HintPath>..\packages\MySqlConnector.3.0.0\lib\net471\MySqlConnector.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.4\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Scrypt, Version=1.3.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Scrypt.NET.1.3.0\lib\net20\Scrypt.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.6.1\lib\net462\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=10.0.0.8, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Configuration.ConfigurationManager.10.0.8\lib\net462\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=10.0.0.15, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Diagnostics.DiagnosticSource.10.0.15\lib\net462\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Pipelines, Version=10.0.0.14, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Pipelines.10.0.14\lib\net462\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.6.3\lib\net462\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.6.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.6.1\lib\net462\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.1.2\lib\net462\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=10.0.0.14, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.10.0.14\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=10.0.0.14, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.10.0.14\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.4.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.6.3\lib\net462\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.ValueTuple" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="ZstdSharp, Version=0.8.8.0, Culture=neutral, PublicKeyToken=8d151af33a4ad5cf, processorArchitecture=MSIL">
+      <HintPath>..\packages\ZstdSharp.Port.0.8.8\lib\net462\ZstdSharp.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Cap18_Streams\C180102_EscritaNumFicheiro_Acrescento_Bruna.cs" />
+    <Compile Include="Cap03_PrimeirosProjetos\C0301_PrimeiroPrograma.cs" />
+    <Compile Include="Cap03_PrimeirosProjetos\C0302_SegundoPrograma.cs" />
+    <Compile Include="Cap05_EstruturasSequenciais\C0501_AreaDoRetangulo.cs" />
+    <Compile Include="Cap05_EstruturasSequenciais\C0502_AreaDoCirculo.cs" />
+    <Compile Include="Cap05_EstruturasSequenciais\C0503_PriNomeEApelido.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\C060103_ValidaOuNaoV3_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\C060102_ValidaOuNaoV2_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\C060101_ValidaOuNao_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\C060104_Classifica_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\C060105_Classifica_V02_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\C060106_Classifica_V03_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\C060107_Classifica_V04_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\C060108_SomaOuSubtrai_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\C060109_ValidaOuNao_V4_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicios06\C060110_ValidaOuNao_V5_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicios06\UFCD-ALG_BomDia_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicios06\UFCD-ALG_MaiordeDoisII_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicios06\UFCD-ALG_MaiorDeDois_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicios06\UFCD-ALG_MaiorDeTres_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicios06\UFCD-ALG_RaizesDe2Grau_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicios_0603\UFCD-ALG_BomDia_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicios_0603\UFCD-ALG_MaiorDeDoisII_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicios_0603\UFCD-ALG_MaiorDeDois_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicios_0603\UFCD-ALG_MaiorDeTres_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicios_0603\UFCD-ALG_OperadorTernário_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicios_0603\UFCD-ALG_RaizesDe2Grau_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicio_0602\UFCD-ALG_BomDia_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicio_0602\UFCD-ALG_MaiorDeDoisII_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicio_0602\UFCD-ALG_MaiorDeDois_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicio_0602\UFCD-ALG_MaiorDeTres_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicio_0602\UFCD-ALG_OperadorTernario_Bruna.cs" />
+    <Compile Include="Cap06EstruturasDeDecisao\Exercicio_0602\UFCD-ALG_RaizesDe2Grau_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\C0704_Ex04SubirDezDegrausV4_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\C0703_Ex03SubirDezDegrausV3_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\C0702_Ex02SubirDezDegrausV2_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\C0701_Ex01SubirDezDegrausV1_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\C0705_Ex05EstudoDoCicloFor_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\Exercicio_0701\UFCD-ALG_B_02_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\Exercicio_0701\UFCD-ALG_B_05_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\Exercicio_0701\UFCD-ALG_B_06_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\Exercicio_0701\UFCD-ALG_B_08_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\Exercicio_0701\UFCD-ALG_Contade1a10de1em1_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\Exercicio_0701\UFCD-ALG_MensagemRepetida_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\Exercicio_0702\UFCD-ALG_B_02_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\Exercicio_0702\UFCD-ALG_B_05_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\Exercicio_0702\UFCD-ALG_B_06_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\Exercicio_0702\UFCD-ALG_B_08_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\Exercicio_0702\UFCD-ALG_ContaDe1a10de1em1_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\Exercicio_0702\UFCD-ALG_MensagemRepetida_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\exercicio_0703\UFCD-ALG-B_08_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\exercicio_0703\UFCD-ALG_B_02_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\exercicio_0703\UFCD-ALG_B_05_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\exercicio_0703\UFCD-ALG_B_06_Bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\exercicio_0703\UFCD-ALG_ContaDe1a10de1em1_bruna.cs" />
+    <Compile Include="Cap07_EstruturasDeCiclo\exercicio_0703\UFCD-ALG_MensagemRepetida_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\C080103_MediaDeNV3_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\C080102_MediaDe5V2_Bruna .cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\C080101_MediaDe5_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\C080105_MinimoDeN_Bruna .cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\C080104_MaximoDeN_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\C080107_OrdemDescendenteDeNValores_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\C080106_OrdemAscendenteDeNValores_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\Exercicios_08.01_A\MediaDeCincoNotas_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\Exercicios_08.01_A\MediaDeCincoNotas_V02_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\Exercicios_08.01_A\MediaDeCincoNotas_V03_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\Exercicios_08.01_A\VetoresFT_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\Exercicios_08.01_A\VetoresFT_MediaDeNotas_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\Exercicios_0802\C080205_ParqueDeEstacionamento_V05_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\Exercicios_0802\C080204_ParqueDeEstacionamento_V04_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\Exercicios_0802\C080203_ParqueDeEstacionamento_V03_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\Exercicios_0802\C080202_ParqueDeEstacionamento_V02_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\Exercicios_0802\C080201_ParqueDeEstacionamento_V01_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\Exercicios_0802\C080206_Pensao_V01_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\Exercicios_0803\C080302_Pensao_V03_Bruna.cs" />
+    <Compile Include="Cap08_VetoresHomogeneos\Exercicios_0803\C080301_Pensao_V02_Bruna.cs" />
+    <Compile Include="Cap05_EstruturasSequenciais\Exercicios05\UFCD-ALG_ExercicioCapitalAcumulado_Bruna.cs" />
+    <Compile Include="Cap05_EstruturasSequenciais\Exercicios05\UFCD-ALG_ExercicioClassificacaoFinalDosAlunos_Bruna.cs" />
+    <Compile Include="Cap05_EstruturasSequenciais\Exercicios05\UFCD-ALG_ExercicioConversaoDeGraus_Bruna.cs" />
+    <Compile Include="Cap05_EstruturasSequenciais\Exercicios05\UFCD-ALG_ExercicioDespesaMedia_Bruna.cs" />
+    <Compile Include="Cap05_EstruturasSequenciais\Exercicios05\UFCD-ALG_ExercicioFuncaoMatematica_Bruna.cs" />
+    <Compile Include="Cap05_EstruturasSequenciais\Exercicios05\UFCD-ALG_ExercicioPitagoras_Bruna.cs" />
+    <Compile Include="Cap09_EstruturasHeterogeneas\C090102_Pensao_V04_Bruna.cs" />
+    <Compile Include="Cap09_EstruturasHeterogeneas\C090101_ParqueDeEstacionamento_V06_Bruna.cs" />
+    <Compile Include="Cap10_Funcoes\10.2_Exercicios\C100203_Pensao_V07_Bruna.cs" />
+    <Compile Include="Cap10_Funcoes\10.2_Exercicios\C100202_Pensao_V06_Bruna.cs" />
+    <Compile Include="Cap10_Funcoes\10.2_Exercicios\C100201_Pensao_V05_Bruna.cs" />
+    <Compile Include="Cap10_Funcoes\C100106_ParqueDeEstacionamento_V12_Bruna.cs" />
+    <Compile Include="Cap10_Funcoes\C100105_ParqueDeEstacionamento_V11_Bruna.cs" />
+    <Compile Include="Cap10_Funcoes\C100104_ParqueDeEstacionamento_V10_Bruna.cs" />
+    <Compile Include="Cap10_Funcoes\C100103_ParqueDeEstacionamento_V09_Bruna.cs" />
+    <Compile Include="Cap10_Funcoes\C100102_ParqueDeEstacionamento_V08_Bruna.cs" />
+    <Compile Include="Cap10_Funcoes\C100101_ParqueDeEstacionamento_V07_Bruna.cs" />
+    <Compile Include="Cap11_Bibliotecas\C110103_Pensao_V08_Bruna.cs" />
+    <Compile Include="Cap11_Bibliotecas\C110102_ParqueDeEstacionamento_V13_Bruna.cs" />
+    <Compile Include="Cap11_Bibliotecas\C110101_FuncoesComuns_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\C120101_ClassePessoa_Dados_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\C120102_ClasseArquivo_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\C120107_ClassePessoa_DadosConstSGII_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\C120105_ClassePessoa_DadosConstSG_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\C120103_ClassePessoa_DadosConst_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\C120106_ClasseArquivoIII_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\C120104_ClasseArquivoII_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\C120108_ClasseArquivoIV_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\C120109_ClassePessoa_DadosConstSGIII_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\C120110_ClasseArquivoV_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\C120111_ClassePessoa_DadosConstSGIIILE_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\C120112_ClasseArquivoVI_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\Ex12_02\C120201_ClasseFormando_Dados_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\Ex12_02\C120202_CentroDeFormacaoI_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\Ex12_02\C120203_ClasseFormando_DadosConst_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\Ex12_02\C120204_CentroDeFormacaoII_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\Ex12_02\C120205_ClasseFormando_DadosConstSGLE_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\Ex12_02\C120206_CentroDeFormacaoIII_Bruna.cs" />
+    <Compile Include="Cap12_ClassesObjetos\Ex12_02\C120207_ParqueDeEstacionamento_Classes_Bruna.cs" />
+    <Compile Include="Cap13_ClasseEObjetosII\C130101_CentroDeFormacaoIV_Abstract_Bruna.cs" />
+    <Compile Include="Cap13_ClasseEObjetosII\C130102_CentroDeFormacaoV_Static_Bruna.cs" />
+    <Compile Include="Cap13_ClasseEObjetosII\C130103_Interface_IComandoTV_Bruna.cs" />
+    <Compile Include="Cap13_ClasseEObjetosII\C130104_Class_TVSony_Bruna.cs" />
+    <Compile Include="Cap14_Solid\C140102_01ParqueDeEstacionamentoClasses_02D_Bruna.cs" />
+    <Compile Include="Cap14_Solid\C140101_01ParqueDeEstacionamentoClasses_01S_Bruna.cs" />
+    <Compile Include="Cap14_Solid\C140103_01ParqueDeEstacionamentoClasses_03O_Bruna.cs" />
+    <Compile Include="Cap14_Solid\C140104_01ParqueDeEstacionamentoClasses_04L_Bruna.cs" />
+    <Compile Include="Cap14_Solid\C140105_01ParqueDeEstacionamentoClasses_05I_Bruna.cs" />
+    <Compile Include="Cap15_Excepcoes\C150101_NumCaixasArmazem_Intro_Bruna.cs" />
+    <Compile Include="Cap15_Excepcoes\C150102_NumCaixasArmazemII_Excecao_Bruna.cs" />
+    <Compile Include="Cap15_Excepcoes\C150103_Excepcao_NumeroNegatiivo_Bruna.cs" />
+    <Compile Include="Cap15_Excepcoes\C150104_NumCaixasArmazemIII_NumNegativo_Bruna.cs" />
+    <Compile Include="Cap15_Excepcoes\C150105_ExcepcaoLimiteSuperior_Bruna.cs" />
+    <Compile Include="Cap15_Excepcoes\C150106_NumCaixasArmazemIV_LimiteSup_Bruna.cs" />
+    <Compile Include="Cap15_Excepcoes\C150107_DividePorZero_Intro_Bruna.cs" />
+    <Compile Include="Cap15_Excepcoes\C150108_DividePorZero_Tratado_Bruna.cs" />
+    <Compile Include="Cap15_Excepcoes\C150109_ThrowFuncCall_Bruna.cs" />
+    <Compile Include="Cap17_Colecoes\C170100_ClassePessoa_DadosConstSGIIILE_Bruna.cs" />
+    <Compile Include="Cap17_Colecoes\C170101_List_Exemplos_Bruna.cs" />
+    <Compile Include="Cap17_Colecoes\C170102_List_Strings_Cidades_Bruna.cs" />
+    <Compile Include="Cap17_Colecoes\C170103_Formando_IComparable_Bruna.cs" />
+    <Compile Include="Cap17_Colecoes\C170104_OrdenarFormandos_V1_Bruna.cs" />
+    <Compile Include="Cap17_Colecoes\C170105_Formando_Comparer_Bruna.cs" />
+    <Compile Include="Cap17_Colecoes\C170106_OrdenarFormandos_V2_Bruna.cs" />
+    <Compile Include="Cap18_Streams\C180104_ParqueDeEstacionamento_V13_Fich_Bruna.cs" />
+    <Compile Include="Cap18_Streams\C180101_EscritaNumFicheiro_Bruna.cs" />
+    <Compile Include="Cap18_Streams\C180103_LeituraDeFicheiro_Bruna.cs" />
+    <Compile Include="Cap18_Streams\C180105_ParqueDeEstacionamento_V14_St_Fich_Bruna.cs" />
+    <Compile Include="Cap18_Streams\C180106_Pensao_V08_Fich_Bruna.cs" />
+    <Compile Include="Cap18_Streams\C180107_Pensao_V09_St_Fich_Bruna.cs" />
+    <Compile Include="Cap18_Streams\Cap_1802\C180201_EncDes_CifraJulioCesar_Bruna.cs" />
+    <Compile Include="Cap18_Streams\Cap_1802\C180202_ParqueDeEstacionamento_V15_St_Fich_EnD_Bruna.cs" />
+    <Compile Include="Cap18_Streams\Cap_1802\C180203_Pensao_V10_St_Fich_EnD_Bruna.cs" />
+    <Compile Include="Cap18_Streams\Cap_1802\C180204_EncDes_AES_V1_Bruna.cs" />
+    <Compile Include="Cap18_Streams\Cap_1802\C180205_EncDes_AES_V2_Bruna.cs" />
+    <Compile Include="Cap18_Streams\Cap_1802\C180206_ParqueDeEstacionamento_V16_St_Fich_EnD_Bruna.cs" />
+    <Compile Include="Cap18_Streams\Cap_1802\C180207_Pensao_V11_St_Fich_AES_Bruna.cs" />
+    <Compile Include="Cap18_Streams\Cap_1803\C180301_Serializacao_Desserializacao_XML_Bruna.cs" />
+    <Compile Include="Cap18_Streams\Cap_1803\C180302_Serializacao_DesSerializacao_JSON_Bruna.cs" />
+    <Compile Include="Cap18_Streams\Cap_1803\C180303_Serializacao_DesSerializacao_JSON_Newtonsoft_Bruna.cs" />
+    <Compile Include="Cap18_Streams\Cap_1803\C180304_Serializacao_DesSerializacao_JSON_Newtonsoft_AES_Bruna.cs" />
+    <Compile Include="Cap19_Acesso_SGBD\C190101_TestaLigacao_MySQL_MySQLData_Bruna.cs" />
+    <Compile Include="Cap19_Acesso_SGBD\C190102_TestaLigacao_MySQL_MySQLConnector_Bruna.cs" />
+    <Compile Include="Cap19_Acesso_SGBD\C190103_TestaLigacao_MySQL_MySQLConnectorII_Bruna.cs" />
+    <Compile Include="Cap19_Acesso_SGBD\C190105_TesteLigacao_MySQL_MySQLConnectorIV_Segura_Bruna.cs" />
+    <Compile Include="Cap19_Acesso_SGBD\Cap19_02\C190201_Utilizadores_CRUD_MySQL_SCRYPT_Bruna.cs" />
+    <Compile Include="Cap19_Acesso_SGBD\Cap19_02\C190202_Utilizadores_CRUD_MySQL_SCRYPT_Async_Bruna.cs" />
+    <Compile Include="ExCap17\UFCD_PCE_FT170101_Produto_Bruna.cs" />
+    <Compile Include="ExCap17\UFCD_PCE_FT170102_Supermercado_Bruna.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Teste_De_Avaliacao\_01_ParOuImpar_Bruna.cs" />
+    <Compile Include="Teste_De_Avaliacao\_02_DoisNumeros_Bruna.cs" />
+    <Compile Include="Teste_De_Avaliacao\_03_Sequencia_Bruna.cs" />
+    <Compile Include="Teste_De_Avaliacao\_04_Estatistica_Bruna.cs" />
+    <Compile Include="Teste_De_Avaliacao\_05_Autocarro_Bruna.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\System.ValueTuple.4.6.2\build\net471\System.ValueTuple.targets" Condition="Exists('..\packages\System.ValueTuple.4.6.2\build\net471\System.ValueTuple.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este projeto faz referência a pacotes do NuGet que não estão presentes neste computador. Use a Restauração de Pacotes do NuGet para baixá-los.  Para obter mais informações, consulte http://go.microsoft.com/fwlink/?LinkID=322105. O arquivo ausente é {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\System.ValueTuple.4.6.2\build\net471\System.ValueTuple.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\System.ValueTuple.4.6.2\build\net471\System.ValueTuple.targets'))" />
+  </Target>
+</Project>
