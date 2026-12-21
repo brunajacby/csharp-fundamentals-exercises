@@ -1,4 +1,4 @@
-﻿//*************************************************************************
+//*************************************************************************
 //* Capítulo 19 - Acesso a SGBD (Sistema de Gestão de Base de Dados)
 //*************************************************************************
 //*
@@ -42,7 +42,7 @@ namespace UFCD5089_Turma04_Console.Cap19_Acesso_SGBD
             // 01. Definir a string de ligação à base de dados MySQL.
             string connectionString = "server=localhost;"
                 + "user=root;"
-                + "password=root;";
+                + "password=;";
             // +"database=nome_da_base_de_dados";
 
 
