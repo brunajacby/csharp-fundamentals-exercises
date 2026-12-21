@@ -1,4 +1,4 @@
-﻿//*************************************************************************
+//*************************************************************************
 //* Capítulo 19 - Ligação a SGBD (Sistema de Gestão de Base de Dados) MySQL
 //*************************************************************************
 //*
@@ -121,7 +121,7 @@ namespace UFCD5089_Turma04_Console.Cap19_Acesso_SGBD
         private static string cadeiaDeConexao = "server=localhost;"
             + "port=3306;"
             + "user=root;"
-            + "password=root;"
+            + "password=;"
             + "database=utilizadoresDB;";
 
 
