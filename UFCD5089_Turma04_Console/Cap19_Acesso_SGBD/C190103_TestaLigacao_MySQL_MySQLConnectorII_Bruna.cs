@@ -1,4 +1,4 @@
-﻿//*************************************************************************
+//*************************************************************************
 //* Capítulo 19 - Acesso a SGBD (Sistema de Gestão de Base de Dados)
 //*************************************************************************
 //*
@@ -47,7 +47,7 @@ namespace UFCD5089_Turma04_Console.Cap19_Acesso_SGBD
             string connectionString = "server=localhost;"   // IP ou nome completamente qualificado da máquina onde está instalado o MySQL.
                 + "port=3306;"                              // Porto de rede (por pré-definição é o 3306).
                 + "user=root;"                              // Utilizador.
-                + "password=root;";                         // Password do utilizador.
+                + "password=;";                         // Password do utilizador.
             // +"database=nome_da_base_de_dados";           // Base de dados (neste caso não é necessária).
 
 
